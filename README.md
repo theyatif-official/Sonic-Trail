@@ -1,5 +1,7 @@
 <img width="1280" height="640" alt="Без названия56_20261130104914" src="https://github.com/user-attachments/assets/ee420e05-212b-47fe-8c4b-913a8b1a6a07" />
+
 # Sonic-Trail
+
 A non-commercial fan game about Sonic.
 This game is completely unrelated to Sega, and all the characters belong to this company and their legal owner. 
 
