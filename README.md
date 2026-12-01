@@ -1,2 +1,12 @@
 # Sonic-Trail
 A non-commercial fan game about Sonic.
+This game is completely unrelated to Sega, and all the characters belong to this company and their legal owner. 
+
+We're in trouble now. Sonic has just won Sonic R, and he's already in his teens. Nothing can save us now. Because he decided to lie on a chaise longue.
+
+# but seriously, this is a fan game that is very ambitious. Sonic as a teenager. Between classical and modern. 
+
+game with a super simple plot. Sonic was lying on a chaise longue, and Eggman blew up the south island.  Just think, nothing unusual.  And together with Tails, they fly to the western island.And Eggman went crazy, and decided to blow up the whole world with a nuclear bomb.And Eggman went crazy, and decided to blow up the whole world with a nuclear bomb. Along the way, he built the Egg Colossus, his most majestic. He's the most powerful one right now.
+
+*Sonic* He's a teenager now. This game is between Sonic Superstars and Sonic 4, I didn't know what was going on, or why it had grown, or why it had sprouted spines. Why are his eyes green?
+Just enjoy it. The game is for **YOU**!
