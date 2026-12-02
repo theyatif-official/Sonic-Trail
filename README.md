@@ -1,4 +1,5 @@
-<img width="1280" height="640" alt="Без названия56_20261130104914" src="https://github.com/user-attachments/assets/ee420e05-212b-47fe-8c4b-913a8b1a6a07" />
+<img width="1280" height="640" alt="Без названия56_20261202100542" src="https://github.com/user-attachments/assets/231d065c-4dda-411f-ac09-6f7401d534dd" />
+
 
 # Sonic-Trail
 
@@ -7,6 +8,7 @@
 
 We're in trouble now. Sonic has just won Sonic R, and he's starting to grow up. Nothing can save us now, because he decided.....
 to lie on a chaise longue.
+
 
 
 # but seriously, this is a fan game that is very ambitious. Sonic as a teenager. Between classical and modern. 
