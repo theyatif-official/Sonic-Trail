@@ -22,4 +22,6 @@ Just enjoy it. The game is for **YOU**!
 # Technical details: 
 The game is based on files from the original Sonic Mania and uses RSDK v5u.Technically, it's implemented soooooo poorly, and it's running on a very early version.
 
+There are also some stolen elements from **Sonic Megamix Mania** and **Sonic 2 Mania**. And, of course, some original **Sonic Mania** files are still being used as well.
+
 **Stay tuned for updates: youtube.com/@the_yatif**
